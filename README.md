@@ -1,36 +1,37 @@
-# Conway's Game of Life -- Generation #73
+# Sine Wave Interference Art -- Day 74
 
 > This repository runs three generative art engines in rotation,
 > committed automatically every day via GitHub Actions -- forever.
 
 ---
 
-## Today's Output  --  Day 219
+## Today's Output  --  Day 220
 
-**Date:** `2026-12-17`
+**Date:** `2026-12-18`
 
 ```
-··········█·██·····██·██·█··························
-·········███··██···██···█···█····█··················
-·················███·█·····██·█··█··················
-··················█··█·····█·····█··················
-····················██·····█···██···················
-····························█·······················
-·····························██···███···············
-····················································
-····················································
-·············████···································
-·············██··█··································
-·██···········█···█····█·█·················███······
-·██··········█··███···██··██························
-·······██···███···██·····██·························
-········██·█···██··█·····██·························
+**+|||||||+++++++++++++***++|||::||++*####*+||:::::|+*####**
+*+|::::||+**##***++||||+++++++++++++******++||::||+**####**+
+|:....:|+**##**+|::..::||++***++||||||||||||||||||+++++++||:
+.....::|+++++|:..    .:|+++++||:..  ..::|||||||:::::::::::::
+:::::::|||||::..   ..:||+++||:.     .::|++++|::.    ..::||||
++||::::::::|::::::::|||+++||::.....:||+***+||:.   ..:|++**++
+*+||::::||++***++++||||+++++||||||+++*****+||:::::|+**###**+
++|::::||+*#####*++||||||++******++++++++++++||||++***###**+|
+::::::|+**###*+||:..::|++**#**++||:::|||+++++++++++++++++|||
+::::::||++++||:..  ..:|++***+|:..   .::|+++++||::...:::|||||
+:::::::::::::.......::||++||:..    ..:|++++|::.     .:|||+||
+||::.....::|||||:::::|||||:::.....::|+++++|::.    .:|++**++|
++|::..::|++****++|||::||||++++|||||+++++++||:::::||+*****++|
+||::::|+*#####*++|::::|++**##***++||||++++++++++++******++||
+||:|||+**###**+|:::::|+**####*+||::::||+******++|||||+++++++
+||||||||+++||:::...::|++***+||:.. ..:|++***++|::....::||++++
+||::.....:::::::::::::|||||::..   ..:|++++||:.     .:||++++|
+|:..   ..::||||||:::::::::::::::::::||||||::..   .::|+++++|:
 ```
 
-**Alive cells:** `84` / `780` (10.8 %)  
-**Restarts:** `0`
-
-Grid uses **toroidal wrapping** so patterns wrap around edges. Auto-restarts if it reaches a still life or dies out.
+Three sine waves with **irrational frequency ratios** (`4.0`, `2.718 ~ e`, `3.141 ~ pi`) interfere and beat against each other.  
+Phase advances `0.25 rad` per day -- the pattern shifts and **never exactly repeats** due to the irrational ratios.
 
 ---
 
@@ -40,12 +41,12 @@ Modes cycle: Life -> Waves -> Fractal -> Life -> ...
 
 | Day | Mode |
 |-----|------|
-| Day 219 | life |  <- today
-| Day 220 | waves |
+| Day 220 | waves |  <- today
 | Day 221 | fractal |
 | Day 222 | life |
 | Day 223 | waves |
 | Day 224 | fractal |
+| Day 225 | life |
 
 ---
 
@@ -54,7 +55,7 @@ Modes cycle: Life -> Waves -> Fractal -> Life -> ...
 1. **GitHub Actions** runs `.github/workflows/daily.yml` every day at noon UTC
 2. `automate.py` reads `life_state.json`, picks today's mode (`day % 3`),
    advances that engine by one step, and regenerates this README
-3. `17` commits are pushed per day for solid dark-green shading on the graph
+3. `15` commits are pushed per day for solid dark-green shading on the graph
 4. All three engines are **infinite** -- they never run out of new content
 
 | Mode | Engine | Why infinite |
